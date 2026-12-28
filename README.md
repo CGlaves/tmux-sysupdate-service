@@ -13,7 +13,7 @@ A systemd service for Ubuntu Linux that automatically starts a detached root `tm
 
 1. Clone this repository to your server:
    ```bash
-   git clone [https://github.com/](https://github.com/)CGlaves/tmux-sysupdate-service.git
+   git clone https://github.com/CGlaves/tmux-sysupdate-service.git
    cd tmux-sysupdate-service
    ```
 
