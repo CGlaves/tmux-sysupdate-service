@@ -1,6 +1,6 @@
 # tmux-sysupdate-service
 
-![Lint Shell Scripts](https://github.com/CGlaves/tmux-sysupdate-service/actions/workflows/shellcheck.yml/badge.svg)
+[![Lint Shell Scripts](https://github.com/CGlaves/tmux-sysupdate-service/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/CGlaves/tmux-sysupdate-service/actions/workflows/shellcheck.yml)
 
 A systemd service for Ubuntu Linux that automatically starts a detached root `tmux` session named `sysupdate` on boot, pre-configured with `htop` and a live JSON `journalctl` feed piped into `lnav`.
 
