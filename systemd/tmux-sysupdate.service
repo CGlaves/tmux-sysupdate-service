@@ -1,0 +1,12 @@
+[Unit]
+Description=Tmux System Monitoring Session (sysupdate)
+After=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/start-tmux-sysupdate.sh
+ExecStop=/usr/bin/tmux kill-session -t sysupdate
+
+[Install]
+WantedBy=multi-user.target
