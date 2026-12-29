@@ -19,5 +19,3 @@ systemctl daemon-reload
 systemctl reset-failed 2>/dev/null || true
 
 echo "Removal complete."
-
-# VSCode edit

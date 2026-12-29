@@ -80,4 +80,3 @@ To stop the service, kill the `sysupdate` session, and remove all installed file
 ```bash
 sudo ./uninstall.sh
 ```
-VSCode Modification
